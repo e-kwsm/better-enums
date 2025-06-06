@@ -649,7 +649,7 @@ class BETTER_ENUMS_CLASS_ATTRIBUTE Enum {                                      \
     using _optional_index = ::better_enums::optional<std::size_t>;             \
                                                                                \
   public:                                                                      \
-    typedef Underlying                                      _integral;         \
+    using _integral = Underlying;                                              \
                                                                                \
     enum _enumerated SetUnderlyingType(Underlying) { __VA_ARGS__ };            \
                                                                                \
