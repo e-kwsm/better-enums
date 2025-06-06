@@ -697,11 +697,11 @@ class BETTER_ENUMS_CLASS_ATTRIBUTE Enum {                                      \
     BETTER_ENUMS_CONSTEXPR_ static bool _is_valid(const char *name);           \
     BETTER_ENUMS_CONSTEXPR_ static bool _is_valid_nocase(const char *name);    \
                                                                                \
-    typedef ::better_enums::_iterable<Enum>             _value_iterable;       \
-    typedef ::better_enums::_iterable<const char*>      _name_iterable;        \
+    using _value_iterable = ::better_enums::_iterable<Enum>;                   \
+    using _name_iterable = ::better_enums::_iterable<const char*>;             \
                                                                                \
-    typedef _value_iterable::iterator                   _value_iterator;       \
-    typedef _name_iterable::iterator                    _name_iterator;        \
+    using _value_iterator = _value_iterable::iterator;                         \
+    using _name_iterator = _name_iterable::iterator;                           \
                                                                                \
     BETTER_ENUMS_CONSTEXPR_ static const std::size_t _size_constant =          \
         BETTER_ENUMS_ID(BETTER_ENUMS_PP_COUNT(__VA_ARGS__));                   \
