@@ -645,8 +645,8 @@ BETTER_ENUMS_ID(GenerateSwitchType(Underlying, __VA_ARGS__))                   \
                                                                                \
 class BETTER_ENUMS_CLASS_ATTRIBUTE Enum {                                      \
   private:                                                                     \
-    typedef ::better_enums::optional<Enum>                  _optional;         \
-    typedef ::better_enums::optional<std::size_t>           _optional_index;   \
+    using _optional = ::better_enums::optional<Enum>;                          \
+    using _optional_index = ::better_enums::optional<std::size_t>;             \
                                                                                \
   public:                                                                      \
     typedef Underlying                                      _integral;         \
