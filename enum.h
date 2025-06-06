@@ -430,7 +430,7 @@ struct _eat_assign {
 
 template <typename Element>
 struct _iterable {
-    typedef const Element*  iterator;
+    using iterator = const Element *;
 
     BETTER_ENUMS_CONSTEXPR_ iterator begin() const { return iterator(_array); }
     BETTER_ENUMS_CONSTEXPR_ iterator end() const
@@ -1276,7 +1276,7 @@ struct map_compare<const wchar_t*> {
 
 template <typename Enum, typename T, typename Compare = map_compare<T> >
 struct map {
-    typedef T (*function)(Enum);
+    using function = T (*)(Enum);
 
     BETTER_ENUMS_CONSTEXPR_ explicit map(function f) : _f(f) { }
 
